@@ -1,0 +1,122 @@
+{
+    "title": "string",
+    "description": "string",
+    "survey_type": "nps",
+    "business_unit": 1,
+    "welcome_message": "string",
+    "completion_message": "string",
+    "is_active": true,
+    "questions": [
+        {
+            "text": "string",
+            "question_type": "nps",
+            "order": 0,
+            "is_required": true,
+            "options": [
+                {
+                    "text": "Very satisfied",
+                    "order": 0
+                },
+                {
+                    "text": "Satisfied",
+                    "order": 1
+                },
+                {
+                    "text": "Neutral",
+                    "order": 2
+                },
+                {
+                    "text": "Dissatisfied",
+                    "order": 3
+                },
+                {
+                    "text": "Very dissatisfied",
+                    "order": 4
+                },
+                {
+                    "text": "Very satisfied",
+                    "order": 5
+                },
+                {
+                    "text": "Satisfied",
+                    "order": 6
+                },
+                {
+                    "text": "Neutral",
+                    "order": 7
+                },
+                {
+                    "text": "Dissatisfied",
+                    "order": 8
+                },
+                {
+                    "text": "Very dissatisfied",
+                    "order": 9
+                }
+            ]
+        },
+        {
+            "text": "string",
+            "question_type": "rating",
+            "order": 1,
+            "is_required": true,
+            "options": [
+                {
+                    "order": 0
+                },
+                {
+                    "order": 1
+                },
+                {
+                    "order": 2
+                },
+                {
+                    "order": 3
+                },
+                {
+                    "order": 4
+                }
+            ]
+        },
+        {
+            "text": "string",
+            "question_type": "open_text",
+            "order": 1,
+            "is_required": true,
+            "options": [
+                {
+                    "text": "string"
+                }
+            ]
+        },
+        {
+            "text": "string",
+            "question_type": "multiple_choice",
+            "order": 1,
+            "is_required": true,
+            "options": [
+                {
+                    "text": "string"
+                },
+                {
+                    "text": "string"
+                },
+                {
+                    "text": "string"
+                }
+            ]
+        },
+        {
+            "text": "string",
+            "question_type": "multiple_choice",
+            "order": 1,
+            "is_required": true,
+            "options": [
+                {
+                    "text": "string",
+                    "boolean": "true"
+                }
+            ]
+        }
+    ]
+}
